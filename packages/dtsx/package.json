@@ -101,8 +101,8 @@
   },
   "devDependencies": {
     "@stacksjs/clapp": "^0.2.17",
-    "bunfig": "^0.15.21",
-    "prettier": "^3.10.1"
+    "bunfig": "^0.15.23",
+    "prettier": "^3.10.3"
   },
   "peerDependencies": {
     "prettier": "^3.10.1"
